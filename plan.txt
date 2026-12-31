@@ -1,0 +1,21 @@
+# Candidate Profile Template
+
+Replace this file with the candidate profile used for internship matching.
+Keep the headings and structure recognizable so the matching module can
+split the profile into useful sections.
+
+Degree:
+University:
+Year:
+
+Skills:
+- Add technical skills
+
+Interests:
+- Add areas of interest
+
+Preferred Internship Types:
+- Add relevant internship roles
+
+Past Projects:
+- Add project names and short descriptions
