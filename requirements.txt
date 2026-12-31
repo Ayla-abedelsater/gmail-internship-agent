@@ -1,0 +1,30 @@
+# Browser automation — controls a Chromium window to interact with Gmail
+playwright==1.58.0
+
+# RAG — semantic embeddings for CV–JD matching (cv_match.py).
+# all-MiniLM-L6-v2 (~80 MB) runs on CPU, downloaded on first use.
+sentence-transformers>=3.0
+numpy>=1.26
+
+# UI — dashboard reads history.jsonl produced by gmail_agent.py.
+streamlit>=1.40
+streamlit-autorefresh>=1.0
+
+# LLM providers for the classifier's primary path. classifier.py routes
+# label decisions through whichever is available — checks ANTHROPIC_API_KEY
+# first (preferred), then OPENAI_API_KEY. Without either, the rule-based
+# path runs and the system still works.
+anthropic>=0.40
+openai>=1.50
+
+# ---------------------------------------------------------------
+# IMPORTANT: Install using python -m pip (not bare pip) to ensure
+# packages land in the same Python that runs the scripts:
+#
+#   python -m pip install -r requirements.txt
+#   python -m playwright install chromium
+#
+# Playwright's Chromium binary is stored at:
+#   ~\AppData\Local\ms-playwright\
+# and is shared across Python versions — only needed once.
+# ---------------------------------------------------------------
