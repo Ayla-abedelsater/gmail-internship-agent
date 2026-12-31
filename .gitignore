@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+*.env
+account_config.json
+*.pem
+*.key
+
+# Gmail data and runtime artifacts
+emails.json
+to_label.json
+history.jsonl
+history_*.jsonl
+history_*.jsonl.bak
+agent.pid
+agent_output.log
+*.log
+
+# Browser downloads / profiles
+browsers/
+playwright/.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
